@@ -1,0 +1,13 @@
+{
+  "name": "react-django-api",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "django-dev": "cd backend && uv run python manage.py runserver 8000",
+    "react-dev": "cd frontend && npm run dev",
+    "dev": "concurrently \"npm run react-dev\" \"npm run django-dev\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.0.1"
+  }
+}
